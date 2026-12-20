@@ -1,6 +1,18 @@
 # c4mate
 Architecture as Code language combining ArchiMate and C4
 
+## AI-assisted modeling
+
+The [c4mate modeling skill](.agents/skills/c4mate-modeling/SKILL.md) provides
+practical modeling guidance alongside the language rules below. Open this
+repository in an agent that supports project skills in `.agents/skills` to make
+the skill available. Depending on the tool, you may need to select it explicitly
+or restart the agent after cloning.
+
+Tools that do not discover `.agents/skills` can still use the guidance by
+reading the skill file and its referenced files. Discovery and invocation
+depend on the tool and its configuration.
+
 ## Language development
 
 The [genesis](genesis/) directory presents the stages of deriving the language vocabulary from [ArchiMate 3.1](https://pubs.opengroup.org/architecture/archimate31-doc/). The vocabulary is also compatible with ArchiMate 4, subject to the intentional consolidations below. If you want to be strictly compliant, you can just avoid keywords for elements removed in ArchiMate 4 (`interactions`, `constraints`, `contracts`, `gaps`, `representations`). The files list keys in YAML syntax; their placeholder values do not yet define model syntax or behavior.
