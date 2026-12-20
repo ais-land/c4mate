@@ -29,7 +29,7 @@ Element keywords use plural names; relationship and connector keywords use singu
 
 ### Elements and attributes
 
-- Every element has four basic attributes: `namespace`, `name`, `displayName`, and `description`. Only `name` is required; the other attributes are optional.
+- Every element has five basic attributes: `namespace`, `name`, `displayName`, `description`, and `level`. Only `name` is required; the other attributes are optional.
 - Namespace segments are separated by `/`. An element inherits its namespace from its containing element when it does not specify one itself. A locally specified namespace is appended to the inherited namespace, and the resulting namespace is inherited by the element's children.
 - The character rules for `name` follow Java identifiers; `/` is not allowed in a name.
 - Elements are defined in arrays under their element-type keywords. The array keyword identifies the element type and is part of an element's identity.
@@ -53,3 +53,13 @@ Element keywords use plural names; relationship and connector keywords use singu
 ### Points to resolve
 
 - The default-relationship table's row and column structure, and whether it stores every type pair or uses a generic rule, still need to be specified.
+
+## Incorporating C4 model levels into the language structure
+
+The `level` attribute represents an element's C4 abstraction level. It is separate from the element type and its nesting: nesting alone does not always increase the C4 level.
+
+- Elements at the model root have level `0`; if specified explicitly, their `level` must be `0`. If `level` is omitted on a nested element, its effective value is determined by the parent.
+- A nested element whose parent has level `0` defaults to level `0` as well. This means any number of nested elements can remain at level `0`.
+- When a parent has a level greater than `0`, a nested element defaults to its parent's level plus one.
+- An explicitly assigned `level` on a nested element overrides the default. It must be greater than or equal to the parent's effective level; it may equal the parent's level or be greater than the level implied by nesting.
+- Setting a nested element's level to `1` activates the incrementing rule for its children: unless explicitly assigned another valid value, each child has level `2`, and the same rule applies to descendants.
