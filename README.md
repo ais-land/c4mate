@@ -1,2 +1,55 @@
 # c4mate
 Architecture as Code language combining ArchiMate and C4
+
+## Language development
+
+The [genesis](genesis/) directory presents the stages of deriving the language vocabulary from [ArchiMate 3.1](https://pubs.opengroup.org/architecture/archimate31-doc/). The vocabulary is also compatible with ArchiMate 4, subject to the intentional consolidations below. If you want to be strictly compliant, you can just avoid keywords for elements removed in ArchiMate 4 (`interactions`, `constraints`, `contracts`, `gaps`, `representations`). The files list keys in YAML syntax; their placeholder values do not yet define model syntax or behavior.
+
+### 1. Full ArchiMate set
+
+[1_full.c4m](genesis/1_full.c4m) lists ArchiMate 3.1 elements, relationships, and relationship connectors. Comments give each concept's category, original name, and inheritance path. Physical elements belong to the Technology layer. Relationships and connectors are distinct kinds of concepts, not elements.
+
+### 2. Consolidation
+
+[2_consolidation.c4m](genesis/2_consolidation.c4m) simplifies names and merges selected elements. Each key retains comments for all its source concepts, including their inheritance paths.
+
+- Remove the `business_`, `application_`, `technology_`, and `implementation_` prefixes. Merge elements with the same remaining name, such as the three kinds of process as `process` and the four kinds of event as `event`.
+- Merge `value_stream` into `process`.
+- Merge `communication_network` and `distribution_network` into `network`.
+- Rename `course_of_action` to `course`, `work_package` to `work`, `system_software` to `system`, and `data_object` to `data`.
+- Rename the `specialization` relationship to `generalization` to allow it to be written from the perspective of a child pointing to its ancestor.
+
+### 3. Language vocabulary
+
+[3_language.c4m](genesis/3_language.c4m) groups the consolidated elements as Composite, Active Structure, Passive Structure, Behavior, Motivation, and Strategy. The merged `processes`, including Value Stream from Strategy, is placed in Behavior. Individual element comments are replaced by one comment per group.
+
+Element keywords use plural names; relationship and connector keywords use singular names. Their values are arrays. The `and` and `or` connectors represent the two ArchiMate Junction variants.
+
+## Model structure and grammar rules
+
+### Elements and attributes
+
+- Every element has four basic attributes: `namespace`, `name`, `displayName`, and `description`. Only `name` is required; the other attributes are optional.
+- Namespace segments are separated by `/`. An element inherits its namespace from its containing element when it does not specify one itself. A locally specified namespace is appended to the inherited namespace, and the resulting namespace is inherited by the element's children.
+- The character rules for `name` follow Java identifiers; `/` is not allowed in a name.
+- Elements are defined in arrays under their element-type keywords. The array keyword identifies the element type and is part of an element's identity.
+
+### Identity and names
+
+- An element is identified by the complete `/`-separated path: its effective namespace segments, followed by the element-type array keyword and `name` for each element from the model root to that element. The complete path is the identifier; it is not necessary to distinguish which segments came from the namespace and which came from nesting.
+- Names must be unique among all children of the same parent, across all element-type arrays, even though the array keyword is part of the identity path.
+
+### Nesting and implicit relationships
+
+- Any element type may be nested under any other element type. Nesting an element creates an implicit relationship between the containing element and the nested element.
+- The default relationship for a pair of containing and nested element types is determined by a relationship table. Because every type may contain every other type, the table conceptually covers the Cartesian product of element types. The representation of this mapping (for example, a generic rule or an expanded table) remains to be chosen.
+
+### Explicit relationships and references
+
+- Relationship tables contain references only, not inline element definitions. A reference is needed to resolve the referenced object's element type.
+- A list entry can use `ref` with a string containing the referenced element's path. The path identifies the element and therefore also determines its type.
+- An absolute reference path starts with `/` and is resolved from the model root. A relative reference path starts with `./` or `../`; `.` denotes the current element and each `..` moves to its parent element. The element used as the starting point for resolving a relative reference remains to be defined.
+
+### Points to resolve
+
+- The default-relationship table's row and column structure, and whether it stores every type pair or uses a generic rule, still need to be specified.

@@ -1,0 +1,78 @@
+# Attribute
+namespace: ""
+name: ""
+displayName: ""
+description: ""
+
+# Reference
+ref: ""
+
+# Composite Element
+products: []
+plateaus: []
+groupings: []
+locations: []
+
+# Active Structure Element
+actors: []
+roles: []
+collaborations: []
+interfaces: []
+components: []
+nodes: []
+devices: []
+systems: []
+paths: []
+networks: []
+equipment: []
+facilities: []
+
+# Passive Structure Element
+objects: []
+contracts: []
+representations: []
+data: []
+artifacts: []
+materials: []
+deliverables: []
+gaps: []
+
+# Behavior Element
+processes: []
+functions: []
+interactions: []
+events: []
+services: []
+works: []
+
+# Motivation Element
+stakeholders: []
+drivers: []
+assessments: []
+goals: []
+outcomes: []
+principles: []
+requirements: []
+constraints: []
+meanings: []
+values: []
+
+# Strategy Element
+resources: []
+capabilities: []
+courses: []
+
+# Relationship
+composition: []
+aggregation: []
+assignment: []
+realization: []
+serving: []
+access: []
+influence: []
+association: []
+triggering: []
+flow: []
+generalization: []
+and: []
+or: []

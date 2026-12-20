@@ -1,0 +1,224 @@
+# ArchiMate 3.1 Specification, chapters 3-11 and 13.
+# https://pubs.opengroup.org/architecture/archimate31-doc/
+# Each comment gives the category, concept name and ancestor path.
+# Physical elements belong to the Technology layer (chapter 11).
+# Junctions and relationships are not elements (figure 1).
+
+# Motivation  Stakeholder  Element/Motivation Element
+stakeholder:
+
+# Motivation  Driver  Element/Motivation Element
+driver:
+
+# Motivation  Assessment  Element/Motivation Element
+assessment:
+
+# Motivation  Goal  Element/Motivation Element
+goal:
+
+# Motivation  Outcome  Element/Motivation Element
+outcome:
+
+# Motivation  Principle  Element/Motivation Element
+principle:
+
+# Motivation  Requirement  Element/Motivation Element
+requirement:
+
+# Motivation  Constraint  Element/Motivation Element/Requirement
+constraint:
+
+# Motivation  Meaning  Element/Motivation Element
+meaning:
+
+# Motivation  Value  Element/Motivation Element
+value:
+
+# Strategy  Resource  Element/Structure Element
+resource:
+
+# Strategy  Capability  Element/Behavior Element/Strategy Behavior Element
+capability:
+
+# Strategy  Value Stream  Element/Behavior Element/Strategy Behavior Element
+value_stream:
+
+# Strategy  Course of Action  Element/Behavior Element
+course_of_action:
+
+# Business  Business Actor  Element/Structure Element/Active Structure Element/Internal Active Structure Element/Business Internal Active Structure Element
+business_actor:
+
+# Business  Business Role  Element/Structure Element/Active Structure Element/Internal Active Structure Element/Business Internal Active Structure Element
+business_role:
+
+# Business  Business Collaboration  Element/Structure Element/Active Structure Element/Internal Active Structure Element/Business Internal Active Structure Element
+business_collaboration:
+
+# Business  Business Interface  Element/Structure Element/Active Structure Element/External Active Structure Element
+business_interface:
+
+# Business  Business Process  Element/Behavior Element/Internal Behavior Element/Business Internal Behavior Element
+business_process:
+
+# Business  Business Function  Element/Behavior Element/Internal Behavior Element/Business Internal Behavior Element
+business_function:
+
+# Business  Business Interaction  Element/Behavior Element/Internal Behavior Element/Business Internal Behavior Element
+business_interaction:
+
+# Business  Business Event  Element/Behavior Element/Event
+business_event:
+
+# Business  Business Service  Element/Behavior Element/External Behavior Element
+business_service:
+
+# Business  Business Object  Element/Structure Element/Passive Structure Element/Business Passive Structure Element
+business_object:
+
+# Business  Contract  Element/Structure Element/Passive Structure Element/Business Passive Structure Element/Business Object
+contract:
+
+# Business  Representation  Element/Structure Element/Passive Structure Element/Business Passive Structure Element
+representation:
+
+# Business  Product  Element/Composite Element
+product:
+
+# Application  Application Component  Element/Structure Element/Active Structure Element/Internal Active Structure Element/Application Internal Active Structure Element
+component:
+
+# Application  Application Collaboration  Element/Structure Element/Active Structure Element/Internal Active Structure Element/Application Internal Active Structure Element
+application_collaboration:
+
+# Application  Application Interface  Element/Structure Element/Active Structure Element/External Active Structure Element
+application_interface:
+
+# Application  Application Function  Element/Behavior Element/Internal Behavior Element/Application Internal Behavior Element
+application_function:
+
+# Application  Application Interaction  Element/Behavior Element/Internal Behavior Element/Application Internal Behavior Element
+application_interaction:
+
+# Application  Application Process  Element/Behavior Element/Internal Behavior Element/Application Internal Behavior Element
+application_process:
+
+# Application  Application Event  Element/Behavior Element/Event
+application_event:
+
+# Application  Application Service  Element/Behavior Element/External Behavior Element
+application_service:
+
+# Application  Data Object  Element/Structure Element/Passive Structure Element
+data_object:
+
+# Technology  Node  Element/Structure Element/Active Structure Element/Technology Active Structure Element/Technology Internal Active Structure Element
+node:
+
+# Technology  Device  Element/Structure Element/Active Structure Element/Technology Active Structure Element/Technology Internal Active Structure Element/Node
+device:
+
+# Technology  System Software  Element/Structure Element/Active Structure Element/Technology Active Structure Element/Technology Internal Active Structure Element/Node
+system_software:
+
+# Technology  Technology Collaboration  Element/Structure Element/Active Structure Element/Technology Active Structure Element/Technology Internal Active Structure Element
+technology_collaboration:
+
+# Technology  Technology Interface  Element/Structure Element/Active Structure Element/External Active Structure Element
+technology_interface:
+
+# Technology  Path  Element/Structure Element/Active Structure Element/Technology Active Structure Element
+path:
+
+# Technology  Communication Network  Element/Structure Element/Active Structure Element/Technology Active Structure Element
+communication_network:
+
+# Technology  Technology Function  Element/Behavior Element/Internal Behavior Element/Technology Internal Behavior Element
+technology_function:
+
+# Technology  Technology Process  Element/Behavior Element/Internal Behavior Element/Technology Internal Behavior Element
+technology_process:
+
+# Technology  Technology Interaction  Element/Behavior Element/Internal Behavior Element/Technology Internal Behavior Element
+technology_interaction:
+
+# Technology  Technology Event  Element/Behavior Element/Event
+technology_event:
+
+# Technology  Technology Service  Element/Behavior Element/External Behavior Element
+technology_service:
+
+# Technology  Artifact  Element/Structure Element/Passive Structure Element/Technology Object
+artifact:
+
+# Technology (Physical)  Equipment  Element/Structure Element/Active Structure Element/Technology Active Structure Element/Technology Internal Active Structure Element/Node
+equipment:
+
+# Technology (Physical)  Facility  Element/Structure Element/Active Structure Element/Technology Active Structure Element/Technology Internal Active Structure Element/Node
+facility:
+
+# Technology (Physical)  Distribution Network  Element/Structure Element/Active Structure Element/Technology Active Structure Element
+distribution_network:
+
+# Technology (Physical)  Material  Element/Structure Element/Passive Structure Element/Technology Object
+material:
+
+# Implementation and Migration  Work Package  Element/Behavior Element/Internal Behavior Element
+work_package:
+
+# Implementation and Migration  Deliverable  Element/Structure Element/Passive Structure Element
+deliverable:
+
+# Implementation and Migration  Implementation Event  Element/Behavior Element/Event
+implementation_event:
+
+# Implementation and Migration  Plateau  Element/Composite Element
+plateau:
+
+# Implementation and Migration  Gap  Element/Structure Element/Passive Structure Element
+gap:
+
+# Other  Grouping  Element/Composite Element
+grouping:
+
+# Other  Location  Element/Composite Element
+location:
+
+# Structural Relationship  Composition  Concept/Relationship
+composition:
+
+# Structural Relationship  Aggregation  Concept/Relationship
+aggregation:
+
+# Structural Relationship  Assignment  Concept/Relationship
+assignment:
+
+# Structural Relationship  Realization  Concept/Relationship
+realization:
+
+# Dependency Relationship  Serving  Concept/Relationship
+serving:
+
+# Dependency Relationship  Access  Concept/Relationship
+access:
+
+# Dependency Relationship  Influence  Concept/Relationship
+influence:
+
+# Dependency Relationship  Association  Concept/Relationship
+association:
+
+# Dynamic Relationship  Triggering  Concept/Relationship
+triggering:
+
+# Dynamic Relationship  Flow  Concept/Relationship
+flow:
+
+# Other Relationship  Specialization  Concept/Relationship
+specialization:
+
+# Relationship Connector  And Junction  Concept/Relationship Connector/Junction
+and:
+
+# Relationship Connector  Or Junction  Concept/Relationship Connector/Junction
+or:

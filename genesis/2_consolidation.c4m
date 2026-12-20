@@ -1,0 +1,187 @@
+# Consolidated from 1_full.c4m (ArchiMate 3.1).
+# Each comment gives the original category, concept name and ancestor path.
+
+# Motivation  Stakeholder  Element/Motivation Element
+stakeholder:
+
+# Motivation  Driver  Element/Motivation Element
+driver:
+
+# Motivation  Assessment  Element/Motivation Element
+assessment:
+
+# Motivation  Goal  Element/Motivation Element
+goal:
+
+# Motivation  Outcome  Element/Motivation Element
+outcome:
+
+# Motivation  Principle  Element/Motivation Element
+principle:
+
+# Motivation  Requirement  Element/Motivation Element
+requirement:
+
+# Motivation  Constraint  Element/Motivation Element/Requirement
+constraint:
+
+# Motivation  Meaning  Element/Motivation Element
+meaning:
+
+# Motivation  Value  Element/Motivation Element
+value:
+
+# Strategy  Resource  Element/Structure Element
+resource:
+
+# Strategy  Capability  Element/Behavior Element/Strategy Behavior Element
+capability:
+
+# Strategy  Course of Action  Element/Behavior Element
+course:
+
+# Business  Business Actor  Element/Structure Element/Active Structure Element/Internal Active Structure Element/Business Internal Active Structure Element
+actor:
+
+# Business  Business Role  Element/Structure Element/Active Structure Element/Internal Active Structure Element/Business Internal Active Structure Element
+role:
+
+# Business  Business Collaboration  Element/Structure Element/Active Structure Element/Internal Active Structure Element/Business Internal Active Structure Element
+# Application  Application Collaboration  Element/Structure Element/Active Structure Element/Internal Active Structure Element/Application Internal Active Structure Element
+# Technology  Technology Collaboration  Element/Structure Element/Active Structure Element/Technology Active Structure Element/Technology Internal Active Structure Element
+collaboration:
+
+# Business  Business Interface  Element/Structure Element/Active Structure Element/External Active Structure Element
+# Application  Application Interface  Element/Structure Element/Active Structure Element/External Active Structure Element
+# Technology  Technology Interface  Element/Structure Element/Active Structure Element/External Active Structure Element
+interface:
+
+# Business  Business Process  Element/Behavior Element/Internal Behavior Element/Business Internal Behavior Element
+# Application  Application Process  Element/Behavior Element/Internal Behavior Element/Application Internal Behavior Element
+# Technology  Technology Process  Element/Behavior Element/Internal Behavior Element/Technology Internal Behavior Element
+# Strategy  Value Stream  Element/Behavior Element/Strategy Behavior Element
+process:
+
+# Business  Business Function  Element/Behavior Element/Internal Behavior Element/Business Internal Behavior Element
+# Application  Application Function  Element/Behavior Element/Internal Behavior Element/Application Internal Behavior Element
+# Technology  Technology Function  Element/Behavior Element/Internal Behavior Element/Technology Internal Behavior Element
+function:
+
+# Business  Business Interaction  Element/Behavior Element/Internal Behavior Element/Business Internal Behavior Element
+# Application  Application Interaction  Element/Behavior Element/Internal Behavior Element/Application Internal Behavior Element
+# Technology  Technology Interaction  Element/Behavior Element/Internal Behavior Element/Technology Internal Behavior Element
+interaction:
+
+# Business  Business Event  Element/Behavior Element/Event
+# Application  Application Event  Element/Behavior Element/Event
+# Technology  Technology Event  Element/Behavior Element/Event
+# Implementation and Migration  Implementation Event  Element/Behavior Element/Event
+event:
+
+# Business  Business Service  Element/Behavior Element/External Behavior Element
+# Application  Application Service  Element/Behavior Element/External Behavior Element
+# Technology  Technology Service  Element/Behavior Element/External Behavior Element
+service:
+
+# Business  Business Object  Element/Structure Element/Passive Structure Element/Business Passive Structure Element
+object:
+
+# Business  Contract  Element/Structure Element/Passive Structure Element/Business Passive Structure Element/Business Object
+contract:
+
+# Business  Representation  Element/Structure Element/Passive Structure Element/Business Passive Structure Element
+representation:
+
+# Business  Product  Element/Composite Element
+product:
+
+# Application  Application Component  Element/Structure Element/Active Structure Element/Internal Active Structure Element/Application Internal Active Structure Element
+component:
+
+# Application  Data Object  Element/Structure Element/Passive Structure Element
+data:
+
+# Technology  Node  Element/Structure Element/Active Structure Element/Technology Active Structure Element/Technology Internal Active Structure Element
+node:
+
+# Technology  Device  Element/Structure Element/Active Structure Element/Technology Active Structure Element/Technology Internal Active Structure Element/Node
+device:
+
+# Technology  System Software  Element/Structure Element/Active Structure Element/Technology Active Structure Element/Technology Internal Active Structure Element/Node
+system:
+
+# Technology  Path  Element/Structure Element/Active Structure Element/Technology Active Structure Element
+path:
+
+# Technology  Communication Network  Element/Structure Element/Active Structure Element/Technology Active Structure Element
+# Technology (Physical)  Distribution Network  Element/Structure Element/Active Structure Element/Technology Active Structure Element
+network:
+
+# Technology  Artifact  Element/Structure Element/Passive Structure Element/Technology Object
+artifact:
+
+# Technology (Physical)  Equipment  Element/Structure Element/Active Structure Element/Technology Active Structure Element/Technology Internal Active Structure Element/Node
+equipment:
+
+# Technology (Physical)  Facility  Element/Structure Element/Active Structure Element/Technology Active Structure Element/Technology Internal Active Structure Element/Node
+facility:
+
+# Technology (Physical)  Material  Element/Structure Element/Passive Structure Element/Technology Object
+material:
+
+# Implementation and Migration  Work Package  Element/Behavior Element/Internal Behavior Element
+work:
+
+# Implementation and Migration  Deliverable  Element/Structure Element/Passive Structure Element
+deliverable:
+
+# Implementation and Migration  Plateau  Element/Composite Element
+plateau:
+
+# Implementation and Migration  Gap  Element/Structure Element/Passive Structure Element
+gap:
+
+# Other  Grouping  Element/Composite Element
+grouping:
+
+# Other  Location  Element/Composite Element
+location:
+
+# Structural Relationship  Composition  Concept/Relationship
+composition:
+
+# Structural Relationship  Aggregation  Concept/Relationship
+aggregation:
+
+# Structural Relationship  Assignment  Concept/Relationship
+assignment:
+
+# Structural Relationship  Realization  Concept/Relationship
+realization:
+
+# Dependency Relationship  Serving  Concept/Relationship
+serving:
+
+# Dependency Relationship  Access  Concept/Relationship
+access:
+
+# Dependency Relationship  Influence  Concept/Relationship
+influence:
+
+# Dependency Relationship  Association  Concept/Relationship
+association:
+
+# Dynamic Relationship  Triggering  Concept/Relationship
+triggering:
+
+# Dynamic Relationship  Flow  Concept/Relationship
+flow:
+
+# Other Relationship  Specialization  Concept/Relationship
+generalization:
+
+# Relationship Connector  And Junction  Concept/Relationship Connector/Junction
+and:
+
+# Relationship Connector  Or Junction  Concept/Relationship Connector/Junction
+or:
