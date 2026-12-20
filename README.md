@@ -17,11 +17,25 @@ The [genesis](genesis/) directory presents the stages of deriving the language v
 - Merge `value_stream` into `process`.
 - Merge `communication_network` and `distribution_network` into `network`.
 - Rename `course_of_action` to `course`, `work_package` to `work`, `system_software` to `system`, and `data_object` to `data`.
-- Rename the `specialization` relationship to `generalization` to allow it to be written from the perspective of a child pointing to its ancestor.
 
 ### 3. Language vocabulary
 
-[3_language.c4m](genesis/3_language.c4m) groups the consolidated elements as Composite, Active Structure, Passive Structure, Behavior, Motivation, and Strategy. The merged `processes`, including Value Stream from Strategy, is placed in Behavior. Individual element comments are replaced by one comment per group.
+[3_language.c4m](genesis/3_language.c4m) groups the consolidated elements as Composite, Active Structure, Passive Structure, Behavior, Motivation, and Strategy. The merged `processes`, including Value Stream from Strategy, is placed in Behavior.
+
+Relationship keywords are written on the element that owns the relationship list. The description determines whether the owner relates to the listed elements or the listed elements relate to the owner. Composition is represented by nesting elements rather than by an explicit `composition` keyword. The other relationship names describe that convention:
+
+- `aggregates` maps to ArchiMate aggregation: this element gathers elements on the list, while those elements may also belong to other elements.
+- `assigned` maps to ArchiMate assignment: elements on the list are assigned to this element.
+- `realizes` maps to ArchiMate realization: this element realizes elements on the list, such as requirements.
+- `consumes` maps to ArchiMate serving: this element uses services provided by elements on the list.
+- `accesses` maps to ArchiMate access: this element accesses objects on the list.
+- `depends` maps to ArchiMate influence: this element depends on elements on the list.
+- `associated` maps to ArchiMate association: this element is associated with elements on the list.
+- `triggered` maps to ArchiMate triggering: this element is triggered by components on the list.
+- `flows` maps to ArchiMate flow: this element gets data from or comes next in sequence after elements on the list.
+- `specializes` maps to ArchiMate specialization: this element specializes elements on the list.
+
+This convention makes the direction in the DSL explicit and keeps the storing element loosely coupled: a consumer can declare the services it consumes, a dependent element can declare what it depends on, and a triggered element can declare what triggers it without the source element maintaining lists of all targets. The relationship definitions retain their ArchiMate meanings when their direction is interpreted by tools or visualizations.
 
 Element keywords use plural names; relationship and connector keywords use singular names. Their values are arrays. The `and` and `or` connectors represent the two ArchiMate Junction variants.
 

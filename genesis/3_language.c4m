@@ -64,16 +64,16 @@ capabilities: []
 courses: []
 
 # Relationship
-composition: []
-aggregation: []
-assignment: []
-realization: []
-serving: []
-access: []
-influence: []
-association: []
-triggering: []
-flow: []
-generalization: []
+                # composition is explicitly defined by nesting elements, so it is not defined as a keyword
+aggregates: []  # (aggregation) this element gathers elements on the list (the listed elements can be parts of other elements as well)
+assigned: []    # (assignment) elements on the list are assigned to this element
+realizes: []    # (realization) this element realizes elements on the list (for instance, requirements)
+consumes: []    # (serving) this element uses services provided by elements on the list
+accesses: []    # (access) this element accesses objects on the list
+depends: []     # (influence) this element depends on elements on the list
+associated: []  # (association) this element is associated with elements on the list
+triggered: []   # (triggering) this element is triggered by components on the list
+flows: []       # (flow) this element receives data from or follows elements on the list in sequence
+specializes: [] # (specialization) this element specializes elements on the list
 and: []
 or: []
