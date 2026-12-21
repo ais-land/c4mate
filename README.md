@@ -1,5 +1,5 @@
 # c4mate
-Architecture as Code language combining ArchiMate and C4
+Enterprise Architecture as Code language combining ArchiMate and C4
 
 ## AI-assisted modeling
 
