@@ -97,9 +97,12 @@ The `level` attribute represents an element's C4 abstraction level. It is separa
 - An explicitly assigned `level` on a nested element overrides the default. It must be greater than or equal to the parent's effective level; it may equal the parent's level or be greater than the level implied by nesting.
 - Setting a nested element's level to `1` activates the incrementing rule for its children: unless explicitly assigned another valid value, each child has level `2`, and the same rule applies to descendants.
 
-## Feedback and issues
+## Feedback, discussions, and issues
 
-Feedback, questions, and proposals are welcome. Anyone with a GitHub account can report an issue or start a topic by [opening a new issue](https://github.com/ais-land/c4mate/issues/new) or browsing [existing issues](https://github.com/ais-land/c4mate/issues).
+Feedback, questions, and proposals are welcome. Anyone with a GitHub account can participate:
+
+- Use [GitHub Discussions](https://github.com/ais-land/c4mate/discussions) for open-ended questions, language design ideas, and general feedback.
+- Use [GitHub Issues](https://github.com/ais-land/c4mate/issues) to report bugs or concrete gaps in the specification by [opening a new issue](https://github.com/ais-land/c4mate/issues/new).
 
 When opening an issue, include:
 
