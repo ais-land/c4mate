@@ -34,6 +34,13 @@ The [genesis](genesis/) directory presents the stages of deriving the language v
 
 [3_language.c4m](genesis/3_language.c4m) groups the consolidated elements as Composite, Active Structure, Passive Structure, Behavior, Motivation, and Strategy. The merged `processes`, including Value Stream from Strategy, is placed in Behavior.
 
+- Composite: `products`, `plateaus`, `groupings`, `locations`
+- Active Structure: `actors`, `roles`, `collaborations`, `interfaces`, `components`, `nodes`, `devices`, `systems`, `paths`, `networks`, `equipment`, `facilities`
+- Passive Structure: `objects`, `contracts`, `representations`, `data`, `artifacts`, `materials`, `deliverables`, `gaps`
+- Behavior: `processes`, `functions`, `interactions`, `events`, `services`, `works`
+- Motivation: `stakeholders`, `drivers`, `assessments`, `goals`, `outcomes`, `principles`, `requirements`, `constraints`, `meanings`, `values`
+- Strategy: `resources`, `capabilities`, `courses`
+
 Relationship keywords are written on the element that owns the relationship list. The description determines whether the owner relates to the listed elements or the listed elements relate to the owner. Composition is represented by nesting elements rather than by an explicit `composition` keyword. The other relationship names describe that convention:
 
 - `aggregates` maps to ArchiMate aggregation: this element gathers elements on the list, while those elements may also belong to other elements.
